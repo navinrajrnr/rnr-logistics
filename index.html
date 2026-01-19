@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RNR Logistics</title>
+  <title>RNR Logistics | City Delivery Services</title>
+  <meta name="description" content="RNR Logistics provides fast, reliable, and affordable intra-city delivery using 2W, 3W, and 4W vehicles." />
+
   <style>
     body {
       margin: 0;
@@ -14,11 +16,15 @@
     header {
       background: #0b5ed7;
       color: white;
-      padding: 30px 20px;
+      padding: 40px 20px;
       text-align: center;
     }
+    header img {
+      width: 90px;
+      margin-bottom: 10px;
+    }
     section {
-      padding: 40px 20px;
+      padding: 50px 20px;
       max-width: 1100px;
       margin: auto;
     }
@@ -34,24 +40,63 @@
     .card {
       background: white;
       padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      color: #0b5ed7;
     }
     footer {
       background: #222;
       color: white;
       text-align: center;
-      padding: 20px;
+      padding: 25px;
     }
     .contact {
       font-size: 18px;
       line-height: 1.8;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      padding: 15px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      padding: 12px 20px;
+      background: #0b5ed7;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
     }
   </style>
 </head>
 <body>
 
 <header>
+  <img src="logo.png" alt="RNR Logistics Logo" />
   <h1>RNR Logistics</h1>
   <p>Fast • Reliable • Affordable City Logistics</p>
 </header>
@@ -59,38 +104,27 @@
 <section>
   <h2>About Us</h2>
   <p>
-    RNR Logistics provides reliable intra-city delivery solutions using
-    two-wheelers, three-wheelers, and four-wheelers. We specialize in
-    fast parcel delivery, e-commerce support, and business logistics.
+    RNR Logistics offers professional intra-city delivery solutions for businesses and individuals.
+    We operate two-wheelers, three-wheelers, and four-wheelers to ensure timely and safe deliveries.
   </p>
 </section>
 
 <section>
   <h2>Our Services</h2>
   <div class="services">
-    <div class="card">
-      <h3>Two-Wheeler Delivery</h3>
-      <p>Quick and economical delivery for small parcels within the city.</p>
-    </div>
-    <div class="card">
-      <h3>Three-Wheeler Delivery</h3>
-      <p>Ideal for medium-sized goods and bulk city transportation.</p>
-    </div>
-    <div class="card">
-      <h3>Four-Wheeler Delivery</h3>
-      <p>Safe and secure transport for large and heavy shipments.</p>
-    </div>
+    <div class="card"><h3>Two-Wheeler Delivery</h3><p>Fast delivery for documents & small parcels.</p></div>
+    <div class="card"><h3>Three-Wheeler Delivery</h3><p>Perfect for medium-sized goods.</p></div>
+    <div class="card"><h3>Four-Wheeler Delivery</h3><p>Best for bulk and heavy shipments.</p></div>
   </div>
 </section>
 
 <section>
-  <h2>Why Choose Us</h2>
-  <ul>
-    <li>✔ On-time delivery</li>
-    <li>✔ Experienced riders</li>
-    <li>✔ Affordable pricing</li>
-    <li>✔ Business & e-commerce support</li>
-  </ul>
+  <h2>Pricing (Indicative)</h2>
+  <div class="pricing">
+    <div class="card"><h3>2 Wheeler</h3><p class="price">₹ Affordable</p></div>
+    <div class="card"><h3>3 Wheeler</h3><p class="price">₹ Competitive</p></div>
+    <div class="card"><h3>4 Wheeler</h3><p class="price">₹ Best Value</p></div>
+  </div>
 </section>
 
 <section>
@@ -99,11 +133,21 @@
     📞 Call / WhatsApp: <strong>7010480586</strong><br />
     📍 Service Area: Within City Limits
   </div>
+
+  <h3>Send Enquiry</h3>
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="tel" placeholder="Mobile Number" required />
+    <textarea placeholder="Your Requirement"></textarea>
+    <button type="submit">Submit</button>
+  </form>
 </section>
 
 <footer>
   <p>© 2026 RNR Logistics. All Rights Reserved.</p>
 </footer>
+
+<a class="whatsapp" href="https://wa.me/917010480586" target="_blank">💬 WhatsApp</a>
 
 </body>
 </html>
